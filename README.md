@@ -86,6 +86,10 @@ This guide complements the official Steamworks documentation:
 
 Always refer to the official Steamworks documentation for the latest requirements, policies, and technical information.
 
+## Community tools
+
+- [Indiely](https://getindiely.com/) - Free Steam page analyzer, capsule artwork tools, and interactive launch checklist. Complements the official Steamworks documentation.
+
 ## 🤝 Contributing
 
 Found outdated information, a missing step, or something that could be explained better?
